@@ -1,5 +1,7 @@
 # text2sql-mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cpenniman12-text2sql-mcp-8eb71c08/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cpenniman12-text2sql-mcp-8eb71c08)
+
 <!-- mcp-name: io.github.cpenniman12/text2sql-mcp -->
 
 MCP server for [text2sql-framework](https://github.com/cpenniman12/text2sql-framework). Plugs into Claude Desktop, Cursor, Goose, or any other MCP-compatible assistant and lets it ask a SQL database questions in natural language.
